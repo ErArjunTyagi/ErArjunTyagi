@@ -1,4 +1,6 @@
 <!-- ==================== 1. HEADER & PIXEL-ART BANNER ==================== -->
+[![MasterHead](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)]()
+
 <div align="center">
   <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="650" alt="Coding Animation" />
 </div>
