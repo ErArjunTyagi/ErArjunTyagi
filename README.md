@@ -10,7 +10,7 @@
 
 <!-- Cyan Typing Animation (Use '+' for spaces and '%7C' for '|' if you edit the text) -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22A6F2&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+%7C+Project+Driven+Learner;C+%26+C%2B%2B+%7C+Python+%7C+Java+%7C+Problem+Solver" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22A6F2&center=true&vCenter=true&width=650&lines=    Computer+Science+Engineering+%7C+Project+Driven+Learner;C+%26+C%2B%2B+%7C+Python+%7C+Java+%7C+Problem+Solver" alt="Typing SVG" />
 </p>
 
 <!-- Header Tagline -->
