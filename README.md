@@ -1,5 +1,8 @@
 <!-- ==================== 1. HEADER & PIXEL-ART BANNER ==================== -->
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:00F260,100:0575E6&height=200&section=header&text=Hey%20there!%20I'm%20Arjun%20Tyagi&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=C%20%7C%20C++%20%7C%20Python%20%7C%20Java%20%7C%20Problem%20Solver&descAlignY=68&descSize=18" alt="Venom Banner" />
+</div>
+<div align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" height="320" alt="Pixel Art Coding Banner" />
 </div>
 
