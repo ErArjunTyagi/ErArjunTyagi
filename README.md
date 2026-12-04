@@ -41,9 +41,8 @@
 <!-- ==================== 2. EDITABLE ABOUT ME ==================== -->
 ## 🧠 About Me
 
-🎓 B.Tech Computer Science & Engineering (202X–202X)  
-🏫 [Your University / College Name, Location]  
-📈 CGPA: [X.XX]/10  
+🎓 B.Tech Computer Science & Engineering (2026–2030)  
+🏫 [Shri Mata Vaishno Devi University]    
 
 I am a **project-driven Computer Science student** with strong interests in **Software Development, Data Structures & Algorithms, and Object-Oriented Programming**.
 
@@ -53,7 +52,7 @@ I enjoy:
 - Strengthening **core CS fundamentals**
 - Understanding systems **beyond surface-level APIs**
 
-> I believe in learning deeply, building honestly, and growing consistently.
+> I believe in learning deeply, working on fundamentals, building honestly, and growing consistently.
 
 <hr />
 
@@ -86,21 +85,11 @@ I enjoy:
 <!-- ==================== 4. EDITABLE KEY PROJECTS ==================== -->
 ## 🚀 Key Projects
 
-### 🛠️ [Project 1 Title - Short Tagline](https://github.com/ErArjunTyagi/YOUR-REPO-1)
-**Status:** 🌐 [View Repository](https://github.com/ErArjunTyagi/YOUR-REPO-1)
+### 🛠️ [**fundamentals**](https://github.com/ErArjunTyagi/)
+**Status:** 🌐 [View Repository](https://github.com/ErArjunTyagi/learningcprogramming)
 
-- **The Goal:** [Write 1 sentence explaining what problem this project solves.]
-- **Tech Stack:** [e.g., C++, Python, Java, File Handling / Data Structures]
-- **Key Features:** [Describe 1–2 main features or modules you implemented.]
-- **Challenge Overcome:** [Explain a technical hurdle you solved while building this project.]
-
-### 🛡️ [Project 2 Title - Short Tagline](https://github.com/ErArjunTyagi/YOUR-REPO-2)
-**Status:** 🌐 [View Repository](https://github.com/ErArjunTyagi/YOUR-REPO-2)
-
-- **The Goal:** [Write 1 sentence explaining what problem this project solves.]
-- **Tech Stack:** [e.g., Java, OOP, Python, CLI / GUI]
-- **Key Features:** [Describe 1–2 main features or modules you implemented.]
-- **Challenge Overcome:** [Explain a technical hurdle you solved while building this project.]
+- **The Goal:** [To make Robust Technical Foundation.]
+- **Tech Stack:** [C/C++/PYTHON/JAVA]
 
 <hr />
 
