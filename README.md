@@ -1,5 +1,8 @@
 <!-- ==================== 1. HEADER & PIXEL-ART BANNER ==================== -->
 <div align="center">
+  <img src="https://raw.githubusercontent.com/ErArjunTyagi/ErArjunTyagi/main/Screenshot%202026-12-04%20174213.png" width="100%" alt="Pixel Art Coding Banner" />
+</div>
+<div align="center">
   <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="650" alt="Coding Animation" />
 </div>
 <div align="center">
