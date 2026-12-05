@@ -97,7 +97,7 @@ I enjoy:
 ## GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ErArjunTyagi&theme=radical&border_radius=6" alt="GitHub Streak and Total Contributions" />
+  <img src="https://streak-stats.demolab.com?user=ErArjunTyagi&theme=radical&&border_radius=6&v=1" alt="GitHub Streak and Total Contributions" />
 </div>
 
 <hr />
